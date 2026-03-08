@@ -1,0 +1,26 @@
+{
+    "name": "mesto_backend_v.1",
+    "author": "Smolin Ivan",
+    "main": "dist/app.js",
+    "devDependencies": {
+        "@types/express": "^5.0.6",
+        "@types/node": "^25.3.0",
+        "@typescript-eslint/eslint-plugin": "^8.56.1",
+        "@typescript-eslint/parser": "^8.56.1",
+        "eslint": "^8.57.1",
+        "eslint-config-airbnb-base": "^15.0.0",
+        "eslint-plugin-import": "^2.32.0",
+        "ts-node-dev": "^2.0.0",
+        "typescript": "^5.9.3"
+    },
+    "scripts": {
+        "start": "ts-node-dev --respawn --transpile-only src/app.ts",
+        "build": "tsc",
+        "serve": "node dist/app.js",
+        "lint": "npx eslint src/**/*.ts"
+    },
+    "dependencies": {
+        "express": "^5.2.1",
+        "mongoose": "^9.2.1"
+    }
+}

@@ -31,7 +31,8 @@ app.use((req: Request, res: Response) => {
   });
 });
 
-app.use((err: Error & { code?: number; message?: string }, req: Request, res: Response, next: NextFunction) => {
+app.use((err: Error & { code?: number; message?: string },
+  req: Request, res: Response, next: NextFunction) => {
   let { code, message } = ERROR.COMMON_ERROR;
 
   if (err.code && err.message) {
@@ -43,7 +44,7 @@ app.use((err: Error & { code?: number; message?: string }, req: Request, res: Re
   }
 
   res.status(code).json({
-    message
+    message,
   });
 });
 
